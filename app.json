@@ -62,7 +62,8 @@
           "image": "./assets/splash-icon.png",
           "resizeMode": "contain"
         }
-      ]
+      ],
+      "./plugins/withAndroidSdk"
     ]
   }
 }
